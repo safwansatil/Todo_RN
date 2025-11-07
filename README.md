@@ -1,50 +1,52 @@
-# Welcome to your Expo app 👋
+# Real-Time Full-Stack Todo App with React Native & Expo
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+This application is a **real, full-stack, real-time to-do app** built using **React Native** and **Expo**, leveraging **Convex** for real-time database capabilities.
 
-## Get started
+## ✨ Features
 
-1. Install dependencies
+* **Cross-Platform:** Works on physical devices and simulators for **Android** and **iOS** with a single JavaScript codebase.
+* **Real-Time Sync:** All updates (create, complete, delete) reflect **instantly** across devices, powered by **Convex**.
+* **Todos Management:**
+    * Add, edit, mark as completed/uncompleted, and delete tasks.
+    * Live progress bar tracking task completion.
+* **Settings & Customization:**
+    * View detailed task statistics (total, completed, remaining).
+    * **Toggle Light/Dark Mode** (fully functional).
+    * **Danger Zone** option to clear all tasks.
+    * *Note: Notification toggle and Auto-sync toggle are currently UI-only features.*
 
-   ```bash
-   npm install
-   ```
+## 📸 Screenshots
 
-2. Start the app
+| Todos Tab | Settings Tab |
+| :---: | :---: |
+| ![Preview of the Todos Tab interface](assets/images/preview2.jpg) | ![Preview of the Settings Tab interface with Dark Mode enabled](assets/images/preview1.jpg) |
 
-   ```bash
-   npx expo start
-   ```
+## 🛠️ Technology Stack
 
-In the output, you'll find options to open the app in a
+* **Framework:** React Native (with Expo)
+* **Database/Backend:** Convex (for real-time capabilities)
+* **Language:** JavaScript
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 🚀 Getting Started
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+1.  **Clone the repository:**
+    ```bash
+    git clone [Your Repository URL]
+    cd [Your Repository Name]
+    ```
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    # or
+    yarn install
+    ```
+3.  **Run the application (requires Expo Go app on your device or an emulator):**
+    ```bash
+    npx expo start
+    ```
 
-## Get a fresh project
+## ✉️ Feedback
 
-When you're ready, run:
+I'm open to feedback and suggestions on this project!
 
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+**Contact:** asf1k.til@gmail.com
